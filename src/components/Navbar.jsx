@@ -46,7 +46,7 @@ const Navbar = () => {
           whileHover={{ scale: 1.05 }}
           className="text-2xl font-bold text-purple-400 tracking-wide"
         >
-          MERI CUTIE
+          MERN Auth
         </motion.h1>
 
         {/* Desktop Menu */}
@@ -109,8 +109,8 @@ const Navbar = () => {
           className="md:hidden bg-black/80 backdrop-blur-md text-white px-6 py-4 space-y-4"
         >
           <p className="hover:text-purple-400 cursor-pointer"  onClick={() => navigate("/")}>Home</p>
-          <p className="hover:text-purple-400 cursor-pointer">I love You</p>
-          <p className="hover:text-purple-400 cursor-pointer">I love you</p>
+          <p className="hover:text-purple-400 cursor-pointer">About</p>
+          <p className="hover:text-purple-400 cursor-pointer">Contact</p>
 
           {user ? (
             <button

@@ -49,11 +49,9 @@ const Home = () => {
         ) : (
           <>
             <h1 className="text-5xl font-bold mb-4 text-white">
-              Welcome  <span className="text-purple-400">MERI BAKUDI 💓</span> 
+              Welcome to <span className="text-purple-400">MERN Auth</span> 🌌
             </h1>
             <p className="text-gray-400 text-lg">
-              Ye love theme tere liye banaya ... muaaahhh 💋
-              <br />
               Please login or signup to get started.
             </p>
           </>
